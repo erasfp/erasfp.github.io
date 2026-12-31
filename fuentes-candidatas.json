@@ -1,0 +1,116 @@
+{
+ "generado": "2026-12-20",
+ "candidatas": [
+  {
+   "dominio": "criatividade.net",
+   "base": "https://criatividade.net/",
+   "web": "https://criatividade.net/",
+   "nombre": "Associação Educativa para o Desenvolvimento da Criatividade",
+   "pais": "Portugal",
+   "tipo": "organizadora",
+   "api": true,
+   "eps": [
+    "posts",
+    "pages"
+   ],
+   "html": "",
+   "estado_http": 200,
+   "title": "Associação Educativa para o Desenvolvimento da Criatividade",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación para profesores dentro del programa Erasmus+. · «Associação Educativa para o Desenvolvimento da Criatividade»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  },
+  {
+   "dominio": "trinitycollege.com",
+   "base": "https://trinitycollege.com/",
+   "web": "https://trinitycollege.com/",
+   "nombre": "Trinity College London",
+   "pais": "Reino Unido",
+   "tipo": "organizadora",
+   "api": false,
+   "eps": [],
+   "html": "https://trinitycollege.com/?s=",
+   "estado_http": 200,
+   "title": "Home | Trinity College London",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación para profesorado de idiomas (CertTESOL, TYLEC). · «Home | Trinity College London»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  },
+  {
+   "dominio": "site.com",
+   "base": "https://frenchinnormandy.my.site.com/",
+   "web": "https://frenchinnormandy.my.site.com/",
+   "nombre": "French in Normandy Booking Portal",
+   "pais": "Francia",
+   "tipo": "organizadora",
+   "api": false,
+   "eps": [],
+   "html": "https://frenchinnormandy.my.site.com/?s=",
+   "estado_http": 200,
+   "title": "French in Normandy Booking Portal",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación para profesores de francés (Teachers Training). · «French in Normandy Booking Portal»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  },
+  {
+   "dominio": "lyon-bleu.com",
+   "base": "https://lyon-bleu.com/",
+   "web": "https://lyon-bleu.com/",
+   "nombre": "Immersion Lyon Bleu International",
+   "pais": "Francia",
+   "tipo": "organizadora",
+   "api": true,
+   "eps": [
+    "posts",
+    "pages"
+   ],
+   "html": "",
+   "estado_http": 200,
+   "title": "Nos partenaires et institutions - Lyon Bleu International",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de francés para profesores y profesionales. · «Nos partenaires et institutions - Lyon Bleu International»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  },
+  {
+   "dominio": "scientix.eu",
+   "base": "https://scientix.eu/",
+   "web": "https://scientix.eu/",
+   "nombre": "Scientix",
+   "pais": "Bélgica",
+   "tipo": "organizadora",
+   "api": false,
+   "eps": [],
+   "html": "https://scientix.eu/?s=",
+   "estado_http": 200,
+   "title": "Scientix Awards",
+   "evidencia": "filtro IA (Gemini): Ofrece desarrollo profesional, MOOCs y formación STEM para docentes. · «Scientix Awards»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  },
+  {
+   "dominio": "tinker-project.eu",
+   "base": "https://tinker-project.eu/",
+   "web": "https://tinker-project.eu/",
+   "nombre": "TINKER",
+   "pais": "",
+   "tipo": "organizadora",
+   "api": true,
+   "eps": [
+    "posts",
+    "pages"
+   ],
+   "html": "",
+   "estado_http": 200,
+   "title": "TINKER training courses – TINKER",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación para educadores en informática. · «TINKER training courses – TINKER»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  }
+ ]
+}

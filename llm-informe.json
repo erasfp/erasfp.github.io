@@ -1,0 +1,580 @@
+{
+ "fecha": "2026-12-20",
+ "modelo": "gemini-3.5-flash-lite",
+ "revisadas": 8,
+ "promovidas": 3,
+ "vistas": {
+  "visitedufinn.com": {
+   "fecha": "2026-12-16",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Finlandia",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación y job shadowing para profesorado Erasmus+."
+  },
+  "spain-internship.com": {
+   "fecha": "2026-12-16",
+   "util": true,
+   "tipo": "intermediaria",
+   "pais": "España",
+   "confianza": "alta",
+   "motivo": "Empresa intermediaria que gestiona movilidades Erasmus+ y prácticas."
+  },
+  "dcuedtrust.ie": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Fundación universitaria centrada en recaudación de fondos y donaciones."
+  },
+  "ictskillnet.ie": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Irlanda",
+   "confianza": "media",
+   "motivo": "Ofrece cursos tecnológicos que podrían interesar para formación continua."
+  },
+  "nuigalway.ie": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "universidad",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Universidad que ofrece cursos y puede acoger movilidad Erasmus+."
+  },
+  "heyzine.com": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Es una plataforma genérica de creación de flipbooks en PDF."
+  },
+  "org.pl": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "PL",
+   "confianza": "alta",
+   "motivo": "Es la Agencia Nacional del programa Erasmus+, no ofrece cursos directos."
+  },
+  "trainingcentre.gr": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "GR",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación y movilidades VET financiadas por Erasmus+."
+  },
+  "asociacionmundus.com": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "intermediaria",
+   "pais": "ES",
+   "confianza": "alta",
+   "motivo": "Empresa especializada en gestión de movilidades y formación para profesorado."
+  },
+  "greenstandardschools.org": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Es una asociación de acreditación ambiental para escuelas de idiomas."
+  },
+  "notiziediprato.it": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "esep-support.eu": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Es la plataforma de soporte oficial europea, no un proveedor."
+  },
+  "academia.si": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Eslovenia",
+   "confianza": "alta",
+   "motivo": "Centro de educación superior profesional que puede acoger movilidades."
+  },
+  "romebusinessschool.com": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Italia",
+   "confianza": "alta",
+   "motivo": "Escuela de negocios que ofrece másteres y formación ejecutiva."
+  },
+  "ind.nl": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "Países Bajos",
+   "confianza": "alta",
+   "motivo": "Portal gubernamental de inmigración y visados de estudiantes."
+  },
+  "duo.nl": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "Países Bajos",
+   "confianza": "alta",
+   "motivo": "Página de error 400 de una institución pública neerlandesa."
+  },
+  "erasmusplus.nl": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "Países Bajos",
+   "confianza": "alta",
+   "motivo": "Es la Agencia Nacional Erasmus+ de Países Bajos."
+  },
+  "europeanculturalacademy.com": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Países Bajos",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación artística orientados a educadores con sección Erasmus+."
+  },
+  "unesco.org": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "motivo": "no responde (error)",
+   "intentos": 1
+  },
+  "telestense.it": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "motivo": "no responde (error)",
+   "intentos": 1
+  },
+  "inschool.fi": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "Finlandia",
+   "confianza": "alta",
+   "motivo": "Es el sistema de gestión estudiantil interno, no un curso."
+  },
+  "oep.fi": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Finlandia",
+   "confianza": "alta",
+   "motivo": "Ofrece desarrollo profesional y formación técnica para docentes de FP."
+  },
+  "efvet.org": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "Bélgica",
+   "confianza": "alta",
+   "motivo": "Es una red europea de centros de FP para políticas, no organizadora de cursos."
+  },
+  "ilmonet.fi": {
+   "fecha": "2026-12-17",
+   "util": false,
+   "tipo": "no",
+   "pais": "Finlandia",
+   "confianza": "alta",
+   "motivo": "Es un portal de cursos generales para ciudadanos, no específico para profesorado."
+  },
+  "imaltuna.com": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "España",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación profesional presenciales."
+  },
+  "wlc.ac.uk": {
+   "fecha": "2026-12-17",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Colegio de educación superior que puede acoger movilidades."
+  },
+  "internships-italy.com": {
+   "fecha": "2026-12-18",
+   "util": true,
+   "tipo": "intermediaria",
+   "pais": "Italia",
+   "confianza": "alta",
+   "motivo": "Empresa intermediaria y de movilidad Erasmus+ para FP."
+  },
+  "avicenna.hu": {
+   "fecha": "2026-12-18",
+   "util": false,
+   "tipo": "no",
+   "pais": "Hungría",
+   "confianza": "alta",
+   "motivo": "Colegio internacional enfocado en estudios y becas para estudiantes."
+  },
+  "europeforall.org": {
+   "fecha": "2026-12-18",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Italia",
+   "confianza": "alta",
+   "motivo": "Organiza cursos, job shadowing y prácticas Erasmus+."
+  },
+  "ghorizons.co.uk": {
+   "fecha": "2026-12-18",
+   "util": true,
+   "tipo": "intermediaria",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Agencia de movilidad Erasmus+ para estudiantes y personal."
+  },
+  "dorea.org": {
+   "fecha": "2026-12-18",
+   "util": false,
+   "motivo": "no responde (error)",
+   "intentos": 1
+  },
+  "lightcastcc.com": {
+   "fecha": "2026-12-18",
+   "util": false,
+   "motivo": "título vacío o dominio aparcado",
+   "intentos": 1
+  },
+  "britishcouncil.org": {
+   "fecha": "2026-12-18",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de preparación para el examen IELTS."
+  },
+  "ons.gov.uk": {
+   "fecha": "2026-12-18",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Es la oficina nacional de estadística del Reino Unido."
+  },
+  "europuente.com": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "intermediaria",
+   "pais": "España",
+   "confianza": "alta",
+   "motivo": "Empresa organizadora de prácticas y movilidad Erasmus+ VET en España."
+  },
+  "europex-change.com": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "intermediaria",
+   "pais": "España",
+   "confianza": "alta",
+   "motivo": "Organización de acogida para prácticas VET y cursos de formación."
+  },
+  "hesl.eu": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación Erasmus+ para profesorado en tecnología y IA."
+  },
+  "accessable.co.uk": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Guía de accesibilidad, sin relación con Erasmus+ ni educación."
+  },
+  "educationpartnershipne.ac.uk": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Es la sección de empleo de un centro educativo."
+  },
+  "tte.co.uk": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Reino Unido",
+   "confianza": "media",
+   "motivo": "Ofrece cursos de formación industrial comercial."
+  },
+  "goo.gl": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Es un enlace a un mapa genérico."
+  },
+  "smaritime.co.uk": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Centro de formación profesional que puede acoger movilidad."
+  },
+  "flippingbook.com": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "media",
+   "motivo": "Es un documento de manual en plataforma de alojamiento."
+  },
+  "ucw.ac.uk": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "universidad",
+   "pais": "Reino Unido",
+   "confianza": "media",
+   "motivo": "Centro de educación superior que puede acoger movilidades."
+  },
+  "independenttrainingservices.co.uk": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "La página web muestra una pantalla de bloqueo."
+  },
+  "barnsleysixthformcollege.co.uk": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "La página web muestra una pantalla de bloqueo."
+  },
+  "junipereducation.org": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Empresa proveedora de diseño web para colegios, sin cursos Erasmus+."
+  },
+  "hilderstonecollege.com": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Reino Unido",
+   "confianza": "media",
+   "motivo": "Escuela de inglés que ofrece cursos de formación para profesores."
+  },
+  "hefp.swiss": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "universidad",
+   "pais": "Suiza",
+   "confianza": "alta",
+   "motivo": "Universidad federal de formación profesional que ofrece formación docente."
+  },
+  "suffp.swiss": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "universidad",
+   "pais": "Suiza",
+   "confianza": "alta",
+   "motivo": "Universidad federal de formación profesional con programas para profesores."
+  },
+  "visiteduestonia.com": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "sfuvet.swiss": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "universidad",
+   "pais": "Suiza",
+   "confianza": "alta",
+   "motivo": "Universidad federal suiza que ofrece formación continua para profesorado de FP."
+  },
+  "dalcroze.ch": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Suiza",
+   "confianza": "media",
+   "motivo": "Instituto que ofrece cursos de música y expresión artística aplicables a docentes."
+  },
+  "movetia.ch": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Suiza",
+   "confianza": "alta",
+   "motivo": "Es la Agencia Nacional de Erasmus+ en Suiza, no una entidad formadora."
+  },
+  "akkreditierungsrat.ch": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Suiza",
+   "confianza": "alta",
+   "motivo": "Consejo de acreditación de educación superior, ajeno a la oferta directa de cursos."
+  },
+  "pcgacademia.pl": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Polonia",
+   "confianza": "alta",
+   "motivo": "Empresa de servicios TI y software para universidades."
+  },
+  "coursera.org": {
+   "fecha": "2026-12-19",
+   "util": false,
+   "tipo": "no",
+   "pais": "Suiza",
+   "confianza": "alta",
+   "motivo": "Plataforma de cursos online masivos (MOOCs)."
+  },
+  "buinho.academy": {
+   "fecha": "2026-12-19",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Portugal",
+   "confianza": "alta",
+   "motivo": "Academia que ofrece cursos de formación para profesorado."
+  },
+  "schooleducationgateway.eu": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "motivo": "no responde (error)",
+   "intentos": 1
+  },
+  "breakbyte.com": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "criatividade.net": {
+   "fecha": "2026-12-20",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Portugal",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación para profesores dentro del programa Erasmus+."
+  },
+  "studentacademy.eu": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "baja",
+   "motivo": "Bloqueado por verificación de seguridad, sin contenido accesible."
+  },
+  "iqschools.net": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "baja",
+   "motivo": "Página en blanco o sin información suficiente sobre cursos."
+  },
+  "myerasmuscourse.com": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "baja",
+   "motivo": "Bloqueado por verificación de seguridad, sin contenido accesible."
+  },
+  "trinitycollege.com": {
+   "fecha": "2026-12-20",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación para profesorado de idiomas (CertTESOL, TYLEC)."
+  },
+  "site.com": {
+   "fecha": "2026-12-20",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Francia",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación para profesores de francés (Teachers Training)."
+  },
+  "erasmusintern.org": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "aideaacademy.eu": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "motivo": "no responde (error)",
+   "intentos": 1
+  },
+  "tourdesk.is": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "tipo": "no",
+   "pais": "Islandia",
+   "confianza": "alta",
+   "motivo": "Es una agencia de excursiones y turismo general."
+  },
+  "lyon-bleu.com": {
+   "fecha": "2026-12-20",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Francia",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de francés para profesores y profesionales."
+  },
+  "europeanschoolnet.org": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "tipo": "no",
+   "pais": "Bélgica",
+   "confianza": "alta",
+   "motivo": "Red europea de ministerios de educación, no organizadora de cursos."
+  },
+  "scientix.eu": {
+   "fecha": "2026-12-20",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Bélgica",
+   "confianza": "alta",
+   "motivo": "Ofrece desarrollo profesional, MOOCs y formación STEM para docentes."
+  },
+  "loess-project.eu": {
+   "fecha": "2026-12-20",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Proyecto europeo sobre educación en suelos, no cursos Erasmus+."
+  },
+  "tinker-project.eu": {
+   "fecha": "2026-12-20",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación para educadores en informática."
+  }
+ }
+}

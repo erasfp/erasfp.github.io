@@ -1,0 +1,194 @@
+{
+ "fecha": "2026-12-20",
+ "fuentes": [
+  {
+   "id": "erasmuslearn",
+   "nombre": "ErasmusLearn",
+   "hallados": 69,
+   "guardados": 0
+  },
+  {
+   "id": "buinho",
+   "nombre": "Buinho Education",
+   "hallados": 0,
+   "guardados": 0
+  },
+  {
+   "id": "euneos",
+   "nombre": "Euneos",
+   "hallados": 166,
+   "guardados": 0
+  },
+  {
+   "id": "cultivating",
+   "nombre": "Cultivating Futures",
+   "hallados": 125,
+   "guardados": 0
+  },
+  {
+   "id": "projectland",
+   "nombre": "Project Land",
+   "hallados": 0,
+   "guardados": 0
+  },
+  {
+   "id": "croatia",
+   "nombre": "Erasmus Courses Croatia",
+   "hallados": 171,
+   "guardados": 0
+  },
+  {
+   "id": "tti",
+   "nombre": "Teacher Training Ireland",
+   "hallados": 0,
+   "guardados": 0
+  },
+  {
+   "id": "pms",
+   "nombre": "PMS Erasmus Plus",
+   "hallados": 68,
+   "guardados": 1
+  },
+  {
+   "id": "ntredu",
+   "nombre": "New Teaching Resources (NTR)",
+   "hallados": 31,
+   "guardados": 0
+  },
+  {
+   "id": "etimalta",
+   "nombre": "ETI Malta",
+   "hallados": 0,
+   "guardados": 0
+  },
+  {
+   "id": "englishmatters",
+   "nombre": "English Matters",
+   "hallados": 75,
+   "guardados": 0
+  },
+  {
+   "id": "itc",
+   "nombre": "ITC International",
+   "hallados": 0,
+   "guardados": 0
+  },
+  {
+   "id": "ela",
+   "nombre": "ELA · Erasmus Training Courses",
+   "hallados": 0,
+   "guardados": 0
+  },
+  {
+   "id": "learninstitute",
+   "nombre": "LEARN Institute",
+   "hallados": 0,
+   "guardados": 0
+  },
+  {
+   "id": "teachersrise",
+   "nombre": "Teachersrise",
+   "hallados": 95,
+   "guardados": 0
+  },
+  {
+   "id": "futurelearning",
+   "nombre": "Future Learning",
+   "hallados": 124,
+   "guardados": 0
+  },
+  {
+   "id": "azureducation",
+   "nombre": "Azur Education",
+   "hallados": 85,
+   "guardados": 0
+  },
+  {
+   "id": "frenchnormandy",
+   "nombre": "French in Normandy · IH",
+   "hallados": 280,
+   "guardados": 0
+  },
+  {
+   "id": "clic",
+   "nombre": "CLIC International House",
+   "hallados": 0,
+   "guardados": 0
+  },
+  {
+   "id": "fc-the-ibd-partnership-group",
+   "nombre": "The IBD Partnership Group",
+   "hallados": 72,
+   "guardados": 35
+  },
+  {
+   "id": "fc-visitedufinn",
+   "nombre": "VisitEDUfinn",
+   "hallados": 162,
+   "guardados": 25
+  },
+  {
+   "id": "fc-training-europe",
+   "nombre": "Training Europe",
+   "hallados": 119,
+   "guardados": 8
+  },
+  {
+   "id": "fc-technology-ireland-ict-skillnet",
+   "nombre": "Technology Ireland ICT Skillnet",
+   "hallados": 228,
+   "guardados": 52
+  },
+  {
+   "id": "fc-training-centre",
+   "nombre": "Training Centre",
+   "hallados": 51,
+   "guardados": 0
+  },
+  {
+   "id": "fc-rome-business-school",
+   "nombre": "Rome Business School",
+   "hallados": 1370,
+   "guardados": 74
+  },
+  {
+   "id": "fc-europe-for-all",
+   "nombre": "Europe For All",
+   "hallados": 57,
+   "guardados": 17
+  },
+  {
+   "id": "fc-europuente",
+   "nombre": "Europuente",
+   "hallados": 83,
+   "guardados": 8
+  },
+  {
+   "id": "fc-hesl-ireland",
+   "nombre": "HESL Ireland",
+   "hallados": 189,
+   "guardados": 89
+  },
+  {
+   "id": "fc-university-centre-weston",
+   "nombre": "University Centre Weston",
+   "hallados": 552,
+   "guardados": 18
+  },
+  {
+   "id": "fc-institut-jaques-dalcroze",
+   "nombre": "Institut Jaques-Dalcroze",
+   "hallados": 318,
+   "guardados": 0
+  },
+  {
+   "id": "fc-account",
+   "nombre": "Account",
+   "hallados": 81,
+   "guardados": 3
+  }
+ ],
+ "total": 330,
+ "hallados": 4571,
+ "catalogo": 840
+}

@@ -1,0 +1,345 @@
+{
+ "fecha": "2026-12-20",
+ "entidades": 155,
+ "revisadas": 40,
+ "paginas": 150,
+ "nuevas": 0,
+ "pendientes": 3,
+ "siguiente": 7,
+ "detalle": [
+  {
+   "entidad": "Intercultural Iceland (ICI)",
+   "url": "https://www.ici.is/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Platform 21",
+   "url": "https://erasmus.courses/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Erasmus Courses Ireland",
+   "url": "https://erasmuscoursesireland.eu/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "European Schoolnet",
+   "url": "http://www.eun.org/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "ITL Institute",
+   "url": "http://itl-institute.com/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 1,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Academia Aprende Erasmus",
+   "url": "https://www.aprendeoposiciones.com/",
+   "estado": "ok",
+   "paginas": 1,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "TeacherCourses.eu",
+   "url": "https://teachercourses.eu",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "CLIC International House",
+   "url": "https://clic.es",
+   "estado": "error",
+   "codigo": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "IDEC Training Centre",
+   "url": "https://idec.gr/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 1,
+   "enlaces": 0
+  },
+  {
+   "entidad": "The IBD Partnership Group",
+   "url": "https://ibdpartnership.co.uk/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "VisitEDUfinn",
+   "url": "https://visitedufinn.com/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 1
+  },
+  {
+   "entidad": "Spain Internship",
+   "url": "https://spain-internship.com/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Training Europe",
+   "url": "https://trainingeurope.eu/",
+   "estado": "ok",
+   "paginas": 4,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Understanding Academy",
+   "url": "https://understanding-academy.eu/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Technology Ireland ICT Skillnet",
+   "url": "https://ictskillnet.ie/",
+   "estado": "ok",
+   "paginas": 4,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "University of Galway",
+   "url": "https://nuigalway.ie/",
+   "estado": "ok",
+   "paginas": 1,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Training Centre",
+   "url": "https://trainingcentre.gr/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Mundus",
+   "url": "https://asociacionmundus.com/",
+   "estado": "ok",
+   "paginas": 1,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Academia",
+   "url": "https://academia.si/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Rome Business School",
+   "url": "https://romebusinessschool.com/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "European Cultural Academy",
+   "url": "https://europeanculturalacademy.com/",
+   "estado": "ok",
+   "paginas": 4,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Internships Italy",
+   "url": "https://internships-italy.com/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 1,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Europe For All",
+   "url": "https://europeforall.org/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Global Horizons",
+   "url": "https://ghorizons.co.uk/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Europuente",
+   "url": "https://europuente.com/",
+   "estado": "ok",
+   "paginas": 4,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "EuropeXchange",
+   "url": "https://europex-change.com/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "HESL Ireland",
+   "url": "https://hesl.eu/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "TTE",
+   "url": "https://tte.co.uk/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "University Centre Weston",
+   "url": "https://ucw.ac.uk/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Skills in Switzerland: Exploring Apprenticeship Excellence",
+   "url": "https://hefp.swiss/",
+   "estado": "ok",
+   "paginas": 4,
+   "sitemap": 1,
+   "enlaces": 1
+  },
+  {
+   "entidad": "Independent Training Services Ltd./SmartStyle Training Ltd. (ITS). Par",
+   "url": "https://independenttrainingservices.co.uk/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Institut Jaques-Dalcroze",
+   "url": "https://dalcroze.ch/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Account",
+   "url": "https://buinho.academy/",
+   "estado": "ok",
+   "paginas": 4,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Twin English Centre Dublin (Twin Group)",
+   "url": "https://www.twinenglishcentres.com/courses/teacher-development",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "MCAST · Institute of Engineering and Transport",
+   "url": "https://www.mcast.edu.mt/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Limerick and Clare ETB · College of FET",
+   "url": "https://www.lcetb.ie/",
+   "estado": "ok",
+   "paginas": 3,
+   "sitemap": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "TU Dublin · School of Mechanical Engineering",
+   "url": "https://www.tudublin.ie/",
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "Cork ETB · Cork College of FET",
+   "url": "https://www.corketb.ie/",
+   "estado": "ok",
+   "paginas": 4,
+   "sitemap": 2,
+   "enlaces": 0
+  },
+  {
+   "entidad": "City of Dublin ETB · Ballyfermot y Finglas",
+   "url": "https://www.cdetb.ie/",
+   "estado": "error",
+   "codigo": 0,
+   "enlaces": 0
+  },
+  {
+   "entidad": "University of Limerick · Faculty of Science and Engineering",
+   "url": "https://www.ul.ie/scieng",
+   "estado": "ok",
+   "paginas": 4,
+   "sitemap": 2,
+   "enlaces": 0
+  }
+ ],
+ "sitemap": 52,
+ "brutos": [
+  {
+   "dominio": "visiteduestonia.com",
+   "url": "https://visiteduestonia.com/erasmus-job-shadowing/",
+   "texto": "INTERESTED IN JOB SHADOWING IN ESTONIA?",
+   "puntos": 4
+  },
+  {
+   "dominio": "sfuvet.swiss",
+   "url": "https://www.sfuvet.swiss/teaching-training/bachelor-and-master-science-vocational-education-and-training",
+   "texto": "EN",
+   "puntos": 3
+  }
+ ],
+ "dudosas": 0
+}
