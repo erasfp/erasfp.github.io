@@ -2,7 +2,7 @@
  "fecha": "2027-01-01",
  "modelo": "gemini-3.5-flash-lite",
  "revisadas": 8,
- "promovidas": 4,
+ "promovidas": 5,
  "vistas": {
   "visitedufinn.com": {
    "fecha": "2026-12-16",
@@ -693,6 +693,70 @@
    "pais": "Irlanda",
    "confianza": "alta",
    "motivo": "Centro educativo con sección explícita de Erasmus+ para acogida."
+  },
+  "desmondcollege.ie": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Instituto de secundaria que puede acoger movilidad de profesorado"
+  },
+  "enniscommunitycollege.com": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Centro educativo de secundaria que puede acoger movilidad"
+  },
+  "glenroecns.ie": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Escuela que puede acoger profesores para Erasmus+"
+  },
+  "scariffcommunitycollege.ie": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Centro de educación secundaria con capacidad de acogida"
+  },
+  "kilkeecommunitycollege.ie": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Centro educativo de secundaria que puede acoger job shadowing."
+  },
+  "limerickschoolofmusic.ie": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Escuela de música orientada a estudiantes, no a profesorado."
+  },
+  "learningandskills.ie": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "La web está suspendida y no ofrece contenido."
+  },
+  "findmycollegecourse.ie": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Buscador interno de grados universitarios para estudiantes."
   }
  }
 }

@@ -1,14 +1,14 @@
 {
  "fecha": "2027-01-01",
  "consultas": [
-  "Erasmus+ \"job shadowing\" VET hosting partner organisation",
-  "Erasmus+ courses teachers \"special needs\" training provider",
-  "\"Erasmus+\" \"job shadowing\" vocational teachers host organisation",
-  "\"job shadowing\" Erasmus+ VET college courses"
+  "Erasmus+ teacher training courses \"job shadowing\" Italy",
+  "Erasmus+ teacher training courses Spain \"job shadowing\"",
+  "\"Erasmus+\" \"staff mobility\" courses teachers training provider",
+  "\"cursos Erasmus+\" \"job shadowing\" profesores formación profesional"
  ],
- "siguiente": 2,
- "total_consultas": 14,
- "dominios": 4,
+ "siguiente": 6,
+ "total_consultas": 18,
+ "dominios": 9,
  "nuevos": 1,
- "pendientes": 14
+ "pendientes": 20
 }

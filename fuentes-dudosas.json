@@ -2,70 +2,6 @@
  "generado": "2027-01-01",
  "lista": [
   {
-   "dominio": "desmondcollege.ie",
-   "host": "desmondcollege.ie",
-   "url": "https://www.desmondcollege.ie/",
-   "texto": "desmondcollege.ie",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "enniscommunitycollege.com",
-   "host": "enniscommunitycollege.com",
-   "url": "http://www.enniscommunitycollege.com/",
-   "texto": "enniscommunitycollege.com",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "glenroecns.ie",
-   "host": "glenroecns.ie",
-   "url": "http://glenroecns.ie/",
-   "texto": "glenroeschool",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "scariffcommunitycollege.ie",
-   "host": "scariffcommunitycollege.ie",
-   "url": "http://www.scariffcommunitycollege.ie/",
-   "texto": "scariffcommunitycollege.ie",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "kilkeecommunitycollege.ie",
-   "host": "kilkeecommunitycollege.ie",
-   "url": "http://www.kilkeecommunitycollege.ie/",
-   "texto": "kilkeecommunitycollege.ie",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "limerickschoolofmusic.ie",
-   "host": "limerickschoolofmusic.ie",
-   "url": "https://limerickschoolofmusic.ie/",
-   "texto": "limerickschoolofmusic.ie",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "learningandskills.ie",
-   "host": "learningandskills.ie",
-   "url": "http://learningandskills.ie/our-courses/quality-assurance/",
-   "texto": "here",
-   "evidencia": "enlace desde https://lcetb.ie/further-education-and-training-division/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "findmycollegecourse.ie",
-   "host": "tudublin.findmycollegecourse.ie",
-   "url": "https://tudublin.findmycollegecourse.ie/",
-   "texto": "Find My College Course",
-   "evidencia": "enlace desde https://www.tudublin.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
    "dominio": "cetbdev2.com",
    "host": "cetbdev2.com",
    "url": "https://cetbdev2.com/further-education-training/quality-assurance-in-fet/",
@@ -175,6 +111,54 @@
    "url": "https://goabroad.com/",
    "texto": "Erasmus+ Job Shadowing for Teachers in Malta | Vivirse",
    "evidencia": "búsqueda web «\"Erasmus+\" \"job shadowing\" vocational teachers host organisation»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "ihmalta.com",
+   "host": "ihmalta.com",
+   "url": "https://ihmalta.com/",
+   "texto": "Teacher development in Malta with Erasmus+ | IH Malta",
+   "evidencia": "búsqueda web «\"Erasmus+\" \"staff mobility\" courses teachers training provider»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "esmovia.es",
+   "host": "esmovia.es",
+   "url": "https://esmovia.es/",
+   "texto": "Job-shadowing",
+   "evidencia": "búsqueda web «\"cursos Erasmus+\" \"job shadowing\" profesores formación profesional»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "gva.es",
+   "host": "portal.edu.gva.es",
+   "url": "https://portal.edu.gva.es/",
+   "texto": "Movilidades Erasmus+ para el profesorado (curso 2024-25)",
+   "evidencia": "búsqueda web «\"cursos Erasmus+\" \"job shadowing\" profesores formación profesional»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "caib.es",
+   "host": "caib.es",
+   "url": "https://caib.es/",
+   "texto": "Erasmus+ 2021-27 - CAIB",
+   "evidencia": "búsqueda web «\"cursos Erasmus+\" \"job shadowing\" profesores formación profesional»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "weebly.com",
+   "host": "erasmuslaflorida.weebly.com",
+   "url": "https://erasmuslaflorida.weebly.com/",
+   "texto": "ERASMUS+ IES LA FLORIDA - Experiencias",
+   "evidencia": "búsqueda web «\"cursos Erasmus+\" \"job shadowing\" profesores formación profesional»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "atlanticlanguage.com",
+   "host": "atlanticlanguage.com",
+   "url": "https://atlanticlanguage.com/",
+   "texto": "Erasmus+ Guide",
+   "evidencia": "búsqueda web «\"cursos Erasmus+\" \"job shadowing\" profesores formación profesional»",
    "detectado": "2027-01-01"
   }
  ]
