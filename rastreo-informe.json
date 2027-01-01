@@ -33,7 +33,7 @@
   },
   {
    "id": "pms",
-   "estado": "bloqueado",
+   "estado": "error",
    "vistos": 0,
    "nuevos": 0
   },

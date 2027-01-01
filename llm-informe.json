@@ -2,7 +2,7 @@
  "fecha": "2027-01-01",
  "modelo": "gemini-3.5-flash-lite",
  "revisadas": 8,
- "promovidas": 5,
+ "promovidas": 1,
  "vistas": {
   "visitedufinn.com": {
    "fecha": "2026-12-16",
@@ -757,6 +757,66 @@
    "pais": "Irlanda",
    "confianza": "alta",
    "motivo": "Buscador interno de grados universitarios para estudiantes."
+  },
+  "cetbdev2.com": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "admin.ch": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "google.ie": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Portal generalista sin relación con Erasmus+."
+  },
+  "engageats.co.uk": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Portal de empleo y contratación del centro, no de formación Erasmus."
+  },
+  "snapchat.com": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Red social sin relación con formación de profesorado."
+  },
+  "libanswers.com": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Preguntas frecuentes sobre servicios estudiantiles de un colegio."
+  },
+  "europassitalian.com": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Italia",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación lingüística y cultural para docentes."
+  },
+  "u.ae": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Emiratos Árabes Unidos",
+   "confianza": "alta",
+   "motivo": "Portal oficial gubernamental de visados y servicios."
   }
  }
 }
