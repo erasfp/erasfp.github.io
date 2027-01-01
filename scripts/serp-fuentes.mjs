@@ -210,4 +210,15 @@ async function principal() {
   console.log(`Búsqueda web: ${lote.length} consultas · ${brutos.size} dominios nuevos · ${nuevas.length} fuentes candidatas · en cola: ${out.length} (siguiente consulta: ${siguiente + 1})`);
 }
 
-principal().catch(e => { console.error('Error:', e.message); process.exit(1); });
+// Los fetch de Node (undici) pueden dejar un socket keep-alive abierto contra algún
+// dominio y el proceso sigue vivo minutos después de terminar (el 1-1-2027 el paso de
+// Gemini tardó 6 min 39 s en cerrar; otra ejecución cerró en 27 s). Ya no queda trabajo
+// pendiente: se vacía la salida y se sale explícitamente.
+principal()
+  .then(() => {
+    const salir = () => process.exit(0);
+    setTimeout(salir, 1500).unref();
+    process.stdout.write('', salir);
+  })
+  .catch(e => { console.error('Error:', e.message); process.exit(1); });
+
