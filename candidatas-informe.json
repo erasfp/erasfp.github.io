@@ -2,7 +2,7 @@
  "fecha": "2027-01-01",
  "cursos": 36,
  "socios": 8,
- "nuevas": 0,
+ "nuevas": 1,
  "fuentes": [
   {
    "url": "https://www.twinenglishcentres.com/courses/teacher-development",
@@ -42,15 +42,15 @@
   {
    "url": "https://www.itc-international.eu/",
    "tipo": "curso",
-   "estado": "ok",
-   "codigo": 200,
+   "estado": "http",
+   "codigo": 500,
    "halladas": 0
   },
   {
    "url": "https://www.itc-international.eu/erasmusplus/ict-in-education",
    "tipo": "curso",
-   "estado": "ok",
-   "codigo": 200,
+   "estado": "http",
+   "codigo": 500,
    "halladas": 0
   },
   {
@@ -231,8 +231,8 @@
   {
    "url": "https://www.monadinstitute.com.tr/courses/apply-ai-robotics-automation-for-trainers/",
    "tipo": "semilla",
-   "estado": "ok",
-   "codigo": 200,
+   "estado": "error",
+   "codigo": 0,
    "halladas": 0
   },
   {
@@ -310,7 +310,7 @@
    "tipo": "socios",
    "estado": "ok",
    "codigo": 200,
-   "halladas": 0
+   "halladas": 1
   }
  ]
 }

@@ -329,25 +329,6 @@
    "origen": "llm"
   },
   {
-   "dominio": "teachersroom.eu",
-   "base": "https://teachersroom.eu/",
-   "web": "https://teachersroom.eu/",
-   "nombre": "Teachers’ Room",
-   "pais": "",
-   "tipo": "organizadora",
-   "api": true,
-   "eps": [
-    "pages",
-    "product"
-   ],
-   "html": "",
-   "estado_http": 200,
-   "title": "Online Courses for Teachers, Free & Paid | Teachers’ Room",
-   "evidencia": "enlace desde https://www.teacheracademy.eu/ · «Online Courses for Teachers»",
-   "confianza": "media",
-   "detectado": "2027-01-01"
-  },
-  {
    "dominio": "idevelopcourses.com",
    "base": "https://idevelopcourses.com/",
    "web": "https://www.idevelopcourses.com/job-shadowings",
@@ -452,6 +433,27 @@
    "estado_http": 200,
    "title": "Kilkee Community College",
    "evidencia": "filtro IA (Gemini): Centro educativo de secundaria que puede acoger job shadowing. · «Kilkee Community College»",
+   "confianza": "alta",
+   "detectado": "2027-01-01",
+   "origen": "llm"
+  },
+  {
+   "dominio": "europassitalian.com",
+   "base": "https://europassitalian.com/",
+   "web": "https://europassitalian.com/",
+   "nombre": "Europass",
+   "pais": "Italia",
+   "tipo": "organizadora",
+   "api": true,
+   "eps": [
+    "posts",
+    "pages",
+    "product"
+   ],
+   "html": "",
+   "estado_http": 200,
+   "title": "Europass > Italian Language School in Florence, Italy & Online",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación lingüística para profesorado. · «Europass > Italian Language School in Florence, Italy & Online»",
    "confianza": "alta",
    "detectado": "2027-01-01",
    "origen": "llm"
