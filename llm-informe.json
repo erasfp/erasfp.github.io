@@ -1,8 +1,8 @@
 {
  "fecha": "2027-01-01",
  "modelo": "gemini-3.5-flash-lite",
- "revisadas": 8,
- "promovidas": 5,
+ "revisadas": 6,
+ "promovidas": 0,
  "vistas": {
   "visitedufinn.com": {
    "fecha": "2026-12-16",
@@ -757,6 +757,50 @@
    "pais": "Irlanda",
    "confianza": "alta",
    "motivo": "Buscador interno de grados universitarios para estudiantes."
+  },
+  "cetbdev2.com": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "admin.ch": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "google.ie": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Portal generalista sin relación con Erasmus+."
+  },
+  "engageats.co.uk": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Página de contratación y empleo, no de formación."
+  },
+  "snapchat.com": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Red social sin contenido formativo Erasmus+."
+  },
+  "libanswers.com": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Preguntas frecuentes de servicios estudiantiles, no formación docente."
   }
  }
 }
