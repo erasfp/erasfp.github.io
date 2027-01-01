@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2027-01-01",
  "fuentes": [
   {
    "id": "erasmuslearn",
@@ -29,7 +29,7 @@
    "id": "croatia",
    "estado": "ok",
    "vistos": 38,
-   "nuevos": 0
+   "nuevos": 1
   },
   {
    "id": "pms",
@@ -71,7 +71,7 @@
    "id": "atlas",
    "estado": "ok",
    "vistos": 17,
-   "nuevos": 0
+   "nuevos": 1
   },
   {
    "id": "lyonbleu",
@@ -95,7 +95,7 @@
    "id": "iberico",
    "estado": "ok",
    "vistos": 1,
-   "nuevos": 0
+   "nuevos": 1
   },
   {
    "id": "idec",
@@ -104,6 +104,6 @@
    "nuevos": 0
   }
  ],
- "nuevos": 0,
- "yaConocidos": 13
+ "nuevos": 3,
+ "yaConocidos": 128
 }

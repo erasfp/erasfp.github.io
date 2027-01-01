@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2027-01-01",
  "consultas": [
-  "Erasmus+ teacher training courses \"job shadowing\" Italy",
-  "Erasmus+ teacher training courses Spain \"job shadowing\"",
-  "\"Erasmus+\" \"staff mobility\" courses teachers training provider",
-  "\"cursos Erasmus+\" \"job shadowing\" profesores formación profesional"
+  "Erasmus+ KA1 courses teachers CLIL \"teacher training\"",
+  "\"Erasmus+\" \"job shadowing\" school host \"training courses\"",
+  "Erasmus+ \"teacher training courses\" Ireland Malta",
+  "\"Erasmus+\" course providers teachers \"staff mobility\""
  ],
- "siguiente": 6,
- "total_consultas": 6,
- "dominios": 18,
- "nuevos": 2,
- "pendientes": 5
+ "siguiente": 10,
+ "total_consultas": 10,
+ "dominios": 8,
+ "nuevos": 3,
+ "pendientes": 9
 }

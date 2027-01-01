@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2027-01-01",
  "modelo": "gemini-3.5-flash-lite",
  "revisadas": 8,
- "promovidas": 3,
+ "promovidas": 4,
  "vistas": {
   "visitedufinn.com": {
    "fecha": "2026-12-16",
@@ -575,6 +575,64 @@
    "pais": "",
    "confianza": "alta",
    "motivo": "Ofrece cursos de formación para educadores en informática."
+  },
+  "actaiacademy.eu": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (error)",
+   "intentos": 1
+  },
+  "eiesp.org": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (error)",
+   "intentos": 1
+  },
+  "education.gov.mt": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "perma-digital.eu": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "UE",
+   "confianza": "alta",
+   "motivo": "Ofrece módulos de formación para profesores financiados por la UE."
+  },
+  "educationfinland.fi": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Finlandia",
+   "confianza": "media",
+   "motivo": "Agrupa proveedores educativos finlandeses que ofrecen formación internacional."
+  },
+  "ilmatieteenlaitos.fi": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Finlandia",
+   "confianza": "alta",
+   "motivo": "Instituto meteorológico nacional, sin relación con formación Erasmus."
+  },
+  "aiskills.eu": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "UE",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación en IA financiados por la UE."
+  },
+  "in-service-training.eu": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Europa",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación presencial para profesorado en Europa."
   }
  }
 }

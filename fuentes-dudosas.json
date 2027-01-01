@@ -1,70 +1,6 @@
 {
- "generado": "2026-12-20",
+ "generado": "2027-01-01",
  "lista": [
-  {
-   "dominio": "actaiacademy.eu",
-   "host": "actaiacademy.eu",
-   "url": "https://actaiacademy.eu/",
-   "texto": "ACT-AI",
-   "evidencia": "enlace desde https://www.eun.org/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "perma-digital.eu",
-   "host": "perma-digital.eu",
-   "url": "https://perma-digital.eu/",
-   "texto": "PERMA-DIGITAL – A Whole School Approach to Digital Well-being",
-   "evidencia": "enlace desde https://www.eun.org/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "eiesp.org",
-   "host": "eiesp.org",
-   "url": "https://www.eiesp.org/",
-   "texto": "European Institute of Education and Social Policy – EIESP",
-   "evidencia": "enlace desde https://www.eun.org/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "education.gov.mt",
-   "host": "education.gov.mt",
-   "url": "https://education.gov.mt/",
-   "texto": "The Ministry for Education, Sport, Youth, Research and Innovation",
-   "evidencia": "enlace desde https://www.eun.org/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "educationfinland.fi",
-   "host": "educationfinland.fi",
-   "url": "https://www.educationfinland.fi/",
-   "texto": "Education Finland",
-   "evidencia": "enlace desde https://www.visitedufinn.com/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "ilmatieteenlaitos.fi",
-   "host": "en.ilmatieteenlaitos.fi",
-   "url": "https://en.ilmatieteenlaitos.fi/local-weather/helsinki",
-   "texto": "Finnish Meteorological Institute’s website.",
-   "evidencia": "enlace desde https://www.visitedufinn.com/general-information/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "aiskills.eu",
-   "host": "academy.aiskills.eu",
-   "url": "https://academy.aiskills.eu/",
-   "texto": "Learn More",
-   "evidencia": "enlace desde https://ictskillnet.ie/fully-funded-courses/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "in-service-training.eu",
-   "host": "in-service-training.eu",
-   "url": "http://in-service-training.eu/",
-   "texto": "",
-   "evidencia": "enlace desde https://trainingcentre.gr/courses/",
-   "detectado": "2026-12-17"
-  },
   {
    "dominio": "inteli.edu.br",
    "host": "inteli.edu.br",
@@ -248,6 +184,54 @@
    "texto": "Europass Italian Language School",
    "evidencia": "enlace desde https://europass.foundation/about-us/",
    "detectado": "2026-12-20"
+  },
+  {
+   "dominio": "u.ae",
+   "host": "u.ae",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id",
+   "texto": "Gobierno de Emiratos",
+   "evidencia": "enlace desde https://vivirse.com/",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "zohopublic.eu",
+   "host": "forms.zohopublic.eu",
+   "url": "https://forms.zohopublic.eu/vivirseworldltd1/form/ErasmusLeadCapture/formperma/W_8lMMmOV5Aa3o6YFhxuVe9upar_jN6Ys6lk_0c5kek?zf_rszfm=1&amp;lang=EN",
+   "texto": "open it in a new tab",
+   "evidencia": "enlace desde https://vivirse.com/erasmus/",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "learninglanguagesabroad.com",
+   "host": "learninglanguagesabroad.com",
+   "url": "https://learninglanguagesabroad.com/",
+   "texto": "Teacher Training",
+   "evidencia": "búsqueda web «Erasmus+ KA1 courses teachers CLIL \"teacher training\"»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "ecenglish.com",
+   "host": "ecenglish.com",
+   "url": "https://ecenglish.com/",
+   "texto": "Erasmus+ for Teachers: English & Teaching Methodology",
+   "evidencia": "búsqueda web «Erasmus+ \"teacher training courses\" Ireland Malta»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "iels.school",
+   "host": "iels.school",
+   "url": "https://iels.school/",
+   "texto": "Erasmus Plus",
+   "evidencia": "búsqueda web «Erasmus+ \"teacher training courses\" Ireland Malta»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "belsmalta.com",
+   "host": "belsmalta.com",
+   "url": "https://belsmalta.com/",
+   "texto": "Erasmus Teacher Training - BELS Malta",
+   "evidencia": "búsqueda web «Erasmus+ \"teacher training courses\" Ireland Malta»",
+   "detectado": "2027-01-01"
   }
  ]
 }

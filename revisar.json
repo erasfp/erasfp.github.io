@@ -1,5 +1,36 @@
 {
- "pendientes": [],
+ "pendientes": [
+  {
+   "titulo": "Split - Intensive English Language Course for Teachers and School Staff (10 days)",
+   "url": "https://erasmuscoursescroatia.com/registration/split-intensive-english-language-course-for-teachers-and-school-staff-10-days/",
+   "fuente": "Erasmus Courses Croatia",
+   "idFuente": "croatia",
+   "pais": "Croacia",
+   "detectado": "2027-01-01",
+   "estado": "pendiente",
+   "motivo": "Detectado por la API de WordPress de Erasmus Courses Croatia"
+  },
+  {
+   "titulo": "English Course in Liverpool | Atlas",
+   "url": "https://atlaslanguageschool.com/english-course-liverpool/",
+   "fuente": "Atlas Language School",
+   "idFuente": "atlas",
+   "pais": "Irlanda / Malta",
+   "detectado": "2027-01-01",
+   "estado": "pendiente",
+   "motivo": "Detectado por la API de WordPress de Atlas Language School"
+  },
+  {
+   "titulo": "Erasmus+ Staff Mobility Courses",
+   "url": "https://proyectoiberico.pl/erasmus-staff-mobility-courses/",
+   "fuente": "Proyecto Ibérico",
+   "idFuente": "iberico",
+   "pais": "Polonia",
+   "detectado": "2027-01-01",
+   "estado": "pendiente",
+   "motivo": "Detectado por la API de WordPress de Proyecto Ibérico"
+  }
+ ],
  "aprobados": [],
  "descartados": []
 }

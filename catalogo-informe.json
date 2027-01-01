@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2027-01-01",
  "fuentes": [
   {
    "id": "erasmuslearn",
@@ -34,7 +34,7 @@
   {
    "id": "croatia",
    "nombre": "Erasmus Courses Croatia",
-   "hallados": 171,
+   "hallados": 173,
    "guardados": 0
   },
   {
@@ -118,8 +118,8 @@
   {
    "id": "fc-the-ibd-partnership-group",
    "nombre": "The IBD Partnership Group",
-   "hallados": 72,
-   "guardados": 35
+   "hallados": 88,
+   "guardados": 51
   },
   {
    "id": "fc-visitedufinn",
@@ -160,14 +160,14 @@
   {
    "id": "fc-europuente",
    "nombre": "Europuente",
-   "hallados": 83,
+   "hallados": 85,
    "guardados": 8
   },
   {
    "id": "fc-hesl-ireland",
    "nombre": "HESL Ireland",
    "hallados": 189,
-   "guardados": 89
+   "guardados": 77
   },
   {
    "id": "fc-university-centre-weston",
@@ -178,7 +178,7 @@
   {
    "id": "fc-institut-jaques-dalcroze",
    "nombre": "Institut Jaques-Dalcroze",
-   "hallados": 318,
+   "hallados": 319,
    "guardados": 0
   },
   {
@@ -188,7 +188,7 @@
    "guardados": 3
   }
  ],
- "total": 330,
- "hallados": 4571,
- "catalogo": 840
+ "total": 334,
+ "hallados": 4592,
+ "catalogo": 856
 }
