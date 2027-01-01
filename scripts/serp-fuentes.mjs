@@ -202,8 +202,10 @@ async function principal() {
   const CUOTA = path.join(RAIZ, 'cuota.json');
   const mes = new Date().toISOString().slice(0, 7);
   const cq = leerJSON(CUOTA, {}) || {};
-  const antes = cq.mes === mes ? Number(cq.serpapi) || 0 : 0;
-  fs.writeFileSync(CUOTA, JSON.stringify({ ...cq, mes, serpapi: antes + lote.length, actualizado: new Date().toISOString() }, null, 1));
+  // Si cambia el mes se empieza de cero: los dos contadores, no solo el propio.
+  const base = cq.mes === mes ? cq : {};
+  const antes = Number(base.serpapi) || 0;
+  fs.writeFileSync(CUOTA, JSON.stringify({ ...base, mes, serpapi: antes + lote.length, gemini: Number(base.gemini) || 0, actualizado: new Date().toISOString() }, null, 1));
 
   console.log(`Búsqueda web: ${lote.length} consultas · ${brutos.size} dominios nuevos · ${nuevas.length} fuentes candidatas · en cola: ${out.length} (siguiente consulta: ${siguiente + 1})`);
 }

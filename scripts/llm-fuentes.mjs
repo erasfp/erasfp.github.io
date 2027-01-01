@@ -235,8 +235,10 @@ async function principal() {
   const CUOTA = path.join(RAIZ, 'cuota.json');
   const mes = new Date().toISOString().slice(0, 7);
   const cq = leerJSON(CUOTA, {}) || {};
-  const antes = cq.mes === mes ? Number(cq.gemini) || 0 : 0;
-  fs.writeFileSync(CUOTA, JSON.stringify({ ...cq, mes, gemini: antes + items.length, actualizado: new Date().toISOString() }, null, 1));
+  // Si cambia el mes se empieza de cero: los dos contadores, no solo el propio.
+  const base = cq.mes === mes ? cq : {};
+  const antes = Number(base.gemini) || 0;
+  fs.writeFileSync(CUOTA, JSON.stringify({ ...base, mes, gemini: antes + items.length, serpapi: Number(base.serpapi) || 0, actualizado: new Date().toISOString() }, null, 1));
 
   console.log(`Filtro IA: modelo ${modelo || '—'} · ${procesados.size} resueltas · ${resultados.length} clasificadas · ${promovidas} promovidas a candidatas · en cola de candidatas: ${(previas.candidatas || []).length} · quedan ${restantes.length} dudosas${fallidos.length ? ' · ' + fallidos.length + ' sin clasificar (siguen en cola)' : ''}`);
   for (const { item, r } of resultados) {
