@@ -56,8 +56,8 @@
   {
    "url": "https://projectland.eu/",
    "tipo": "curso",
-   "estado": "error",
-   "codigo": 0,
+   "estado": "ok",
+   "codigo": 202,
    "halladas": 0
   },
   {
@@ -252,8 +252,8 @@
   {
    "url": "https://erasmustrainingcourses.com/erasmus-job-shadowing",
    "tipo": "semilla",
-   "estado": "error",
-   "codigo": 0,
+   "estado": "ok",
+   "codigo": 202,
    "halladas": 0
   },
   {
@@ -299,10 +299,24 @@
    "halladas": 0
   },
   {
+   "url": "https://projectland.eu/partners",
+   "tipo": "socios",
+   "estado": "ok",
+   "codigo": 202,
+   "halladas": 0
+  },
+  {
    "url": "https://erasmuscoursescroatia.com/about",
    "tipo": "socios",
    "estado": "ok",
    "codigo": 200,
+   "halladas": 0
+  },
+  {
+   "url": "https://teachertraining.ie/partners",
+   "tipo": "socios",
+   "estado": "ok",
+   "codigo": 202,
    "halladas": 0
   },
   {
