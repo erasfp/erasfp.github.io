@@ -5,7 +5,7 @@
   "ok": 77,
   "bloqueados": 14,
   "rotos": 0,
-  "dudosos": 1
+  "dudosos": 6
  },
  "fuentes": {
   "projectland": {
@@ -58,8 +58,8 @@
    "detectados": 0,
    "añadidos": 0
   },
-  "ela": {
-   "nombre": "ELA · Erasmus Training Courses",
+  "itc": {
+   "nombre": "ITC International",
    "detectados": 0,
    "añadidos": 0
   },
@@ -108,9 +108,9 @@
    "detectados": 35,
    "añadidos": 0
   },
-  "fc-training-centre": {
-   "nombre": "Training Centre",
-   "detectados": 44,
+  "fc-europe-for-all": {
+   "nombre": "Europe For All",
+   "detectados": 11,
    "añadidos": 0
   },
   "fc-europe-for-all": {
@@ -143,6 +143,11 @@
    "detectados": 18,
    "añadidos": 0
   },
+  "buinho": {
+   "nombre": "Buinho Education",
+   "detectados": 0,
+   "añadidos": 0
+  },
   "fc-rome-business-school": {
    "nombre": "Rome Business School",
    "detectados": 36,
@@ -150,7 +155,7 @@
   },
   "pms": {
    "nombre": "PMS Erasmus Plus",
-   "detectados": 0,
+   "detectados": 2,
    "añadidos": 0
   },
   "buinho": {
