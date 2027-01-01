@@ -1,14 +1,14 @@
 {
  "fecha": "2027-01-01",
  "consultas": [
-  "Erasmus+ KA1 courses teachers CLIL \"teacher training\"",
-  "\"Erasmus+\" \"job shadowing\" school host \"training courses\"",
-  "Erasmus+ \"teacher training courses\" Ireland Malta",
-  "\"Erasmus+\" course providers teachers \"staff mobility\""
+  "Erasmus+ \"job shadowing\" VET hosting partner organisation",
+  "Erasmus+ courses teachers \"special needs\" training provider",
+  "\"Erasmus+\" \"job shadowing\" vocational teachers host organisation",
+  "\"job shadowing\" Erasmus+ VET college courses"
  ],
- "siguiente": 10,
- "total_consultas": 10,
- "dominios": 8,
- "nuevos": 3,
- "pendientes": 9
+ "siguiente": 2,
+ "total_consultas": 14,
+ "dominios": 4,
+ "nuevos": 1,
+ "pendientes": 14
 }

@@ -46,8 +46,8 @@
   {
    "id": "pms",
    "nombre": "PMS Erasmus Plus",
-   "hallados": 68,
-   "guardados": 1
+   "hallados": 0,
+   "guardados": 0
   },
   {
    "id": "ntredu",
@@ -188,7 +188,7 @@
    "guardados": 3
   }
  ],
- "total": 334,
- "hallados": 4592,
+ "total": 333,
+ "hallados": 4524,
  "catalogo": 856
 }

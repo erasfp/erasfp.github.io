@@ -633,6 +633,66 @@
    "pais": "Europa",
    "confianza": "alta",
    "motivo": "Ofrece cursos de formación presencial para profesorado en Europa."
+  },
+  "inteli.edu.br": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "mg2imalta.com": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "eu4dual.education": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "universidad",
+   "pais": "Europa",
+   "confianza": "alta",
+   "motivo": "Universidad europea con programas de movilidad e investigación para profesorado."
+  },
+  "collegeoffet.ie": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Centro de formación profesional que ofrece cursos y opciones educativas."
+  },
+  "abbeyfealecollege.ie": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Colegio de educación secundaria local, sin oferta Erasmus para profesores."
+  },
+  "castletroycollege.ie": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Centro de educación secundaria, no enfocado en formación Erasmus de docentes."
+  },
+  "mungretcommunitycollege.ie": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Irlanda",
+   "confianza": "media",
+   "motivo": "Colegio de educación secundaria que puede acoger movilidades Erasmus+."
+  },
+  "thomondcommunitycollege.ie": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "Irlanda",
+   "confianza": "alta",
+   "motivo": "Centro educativo con sección explícita de Erasmus+ para acogida."
   }
  }
 }

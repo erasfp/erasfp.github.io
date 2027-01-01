@@ -2,70 +2,6 @@
  "generado": "2027-01-01",
  "lista": [
   {
-   "dominio": "inteli.edu.br",
-   "host": "inteli.edu.br",
-   "url": "https://www.inteli.edu.br/",
-   "texto": "Inteli – Instituto de Tecnologia e Liderança",
-   "evidencia": "enlace desde https://www.academia.si/erasmus-plus/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "mg2imalta.com",
-   "host": "mg2imalta.com",
-   "url": "https://mg2imalta.com/",
-   "texto": "Part-time courses",
-   "evidencia": "enlace desde https://mcast.edu.mt/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "eu4dual.education",
-   "host": "eu4dual.education",
-   "url": "https://eu4dual.education/",
-   "texto": "Read More",
-   "evidencia": "enlace desde https://mcast.edu.mt/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "collegeoffet.ie",
-   "host": "collegeoffet.ie",
-   "url": "https://collegeoffet.ie/",
-   "texto": "LEARN MORE",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "abbeyfealecollege.ie",
-   "host": "abbeyfealecollege.ie",
-   "url": "http://www.abbeyfealecollege.ie/",
-   "texto": "abbeyfealecollege.ie",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "castletroycollege.ie",
-   "host": "castletroycollege.ie",
-   "url": "http://castletroycollege.ie/",
-   "texto": "castletroycollege.ie",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "mungretcommunitycollege.ie",
-   "host": "mungretcommunitycollege.ie",
-   "url": "https://mungretcommunitycollege.ie/",
-   "texto": "mungretcommunitycollege.ie",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
-   "dominio": "thomondcommunitycollege.ie",
-   "host": "thomondcommunitycollege.ie",
-   "url": "http://www.thomondcommunitycollege.ie/",
-   "texto": "thomondcommunitycollege.ie",
-   "evidencia": "enlace desde https://lcetb.ie/",
-   "detectado": "2026-12-17"
-  },
-  {
    "dominio": "desmondcollege.ie",
    "host": "desmondcollege.ie",
    "url": "https://www.desmondcollege.ie/",
@@ -231,6 +167,14 @@
    "url": "https://belsmalta.com/",
    "texto": "Erasmus Teacher Training - BELS Malta",
    "evidencia": "búsqueda web «Erasmus+ \"teacher training courses\" Ireland Malta»",
+   "detectado": "2027-01-01"
+  },
+  {
+   "dominio": "goabroad.com",
+   "host": "goabroad.com",
+   "url": "https://goabroad.com/",
+   "texto": "Erasmus+ Job Shadowing for Teachers in Malta | Vivirse",
+   "evidencia": "búsqueda web «\"Erasmus+\" \"job shadowing\" vocational teachers host organisation»",
    "detectado": "2027-01-01"
   }
  ]

@@ -29,12 +29,12 @@
    "id": "croatia",
    "estado": "ok",
    "vistos": 38,
-   "nuevos": 1
+   "nuevos": 0
   },
   {
    "id": "pms",
-   "estado": "ok",
-   "vistos": 3,
+   "estado": "error",
+   "vistos": 0,
    "nuevos": 0
   },
   {
@@ -71,7 +71,7 @@
    "id": "atlas",
    "estado": "ok",
    "vistos": 17,
-   "nuevos": 1
+   "nuevos": 0
   },
   {
    "id": "lyonbleu",
@@ -95,7 +95,7 @@
    "id": "iberico",
    "estado": "ok",
    "vistos": 1,
-   "nuevos": 1
+   "nuevos": 0
   },
   {
    "id": "idec",
@@ -104,6 +104,6 @@
    "nuevos": 0
   }
  ],
- "nuevos": 3,
- "yaConocidos": 128
+ "nuevos": 0,
+ "yaConocidos": 123
 }

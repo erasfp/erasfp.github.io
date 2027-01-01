@@ -1,9 +1,10 @@
 {
- "fecha": "2026-12-17T06:29:21.511Z",
- "nuevos": 116,
- "pendientes": 116,
+ "fecha": "2027-01-01T10:27:32.740Z",
+ "nuevos": 3,
+ "pendientes": 3,
  "enviado": true,
- "ultimoEnviado": "2026-12-16T12:23:17.777Z",
- "omitido": true,
- "motivo": "Ya se envió el resumen de esta semana (2026-12-16). No se repite."
+ "ultimoEnviado": "2027-01-01T10:27:32.740Z",
+ "destino": [
+  "jrgmartn@gmail.com"
+ ]
 }
