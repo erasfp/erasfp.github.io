@@ -33,8 +33,8 @@
   },
   {
    "id": "pms",
-   "estado": "bloqueado",
-   "vistos": 0,
+   "estado": "ok",
+   "vistos": 3,
    "nuevos": 0
   },
   {
@@ -105,5 +105,5 @@
   }
  ],
  "nuevos": 0,
- "yaConocidos": 123
+ "yaConocidos": 126
 }
