@@ -2,14 +2,6 @@
  "generado": "2027-01-01",
  "lista": [
   {
-   "dominio": "cetbdev2.com",
-   "host": "cetbdev2.com",
-   "url": "https://cetbdev2.com/further-education-training/quality-assurance-in-fet/",
-   "texto": "Click HERE for more information about Quality Assurance in FET.",
-   "evidencia": "enlace desde https://www.corketb.ie/further-education-training/",
-   "detectado": "2026-12-17"
-  },
-  {
    "dominio": "google.ie",
    "host": "google.ie",
    "url": "https://www.google.ie/maps/place/University+College+Cork/@51.8889472,-8.474624,14z/data=!4m5!3m4!1s0x4844902380bbc323:0x4d8a4bf0835e5291!8m2!3d51.8921099!4d-8.4932739",
@@ -40,30 +32,6 @@
    "texto": "here",
    "evidencia": "enlace desde https://www.cityofglasgowcollege.ac.uk/studying-city-glasgow-college/information-new-students",
    "detectado": "2026-12-18"
-  },
-  {
-   "dominio": "admin.ch",
-   "host": "sbfi.admin.ch",
-   "url": "https://www.sbfi.admin.ch/sbfi/fr/home/formation/mobilite/programmes-d_education--de-formation-professionnelle-et-de-jeune.html",
-   "texto": "solution suisse",
-   "evidencia": "enlace desde https://www.bfh.ch/fr/etudes/etudes-internationales/charte-erasmus-enseignement-superieur/",
-   "detectado": "2026-12-19"
-  },
-  {
-   "dominio": "europassitalian.com",
-   "host": "europassitalian.com",
-   "url": "https://www.europassitalian.com/",
-   "texto": "Europass Italian Language School",
-   "evidencia": "enlace desde https://europass.foundation/about-us/",
-   "detectado": "2026-12-20"
-  },
-  {
-   "dominio": "u.ae",
-   "host": "u.ae",
-   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id",
-   "texto": "Gobierno de Emiratos",
-   "evidencia": "enlace desde https://vivirse.com/",
-   "detectado": "2027-01-01"
   },
   {
    "dominio": "zohopublic.eu",

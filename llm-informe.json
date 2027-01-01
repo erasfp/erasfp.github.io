@@ -1,8 +1,8 @@
 {
  "fecha": "2027-01-01",
  "modelo": "gemini-3.5-flash-lite",
- "revisadas": 8,
- "promovidas": 5,
+ "revisadas": 4,
+ "promovidas": 1,
  "vistas": {
   "visitedufinn.com": {
    "fecha": "2026-12-16",
@@ -757,6 +757,34 @@
    "pais": "Irlanda",
    "confianza": "alta",
    "motivo": "Buscador interno de grados universitarios para estudiantes."
+  },
+  "cetbdev2.com": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "admin.ch": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "motivo": "no responde (http)",
+   "intentos": 1
+  },
+  "europassitalian.com": {
+   "fecha": "2027-01-01",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Italia",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación para profesorado en Florencia."
+  },
+  "u.ae": {
+   "fecha": "2027-01-01",
+   "util": false,
+   "tipo": "no",
+   "pais": "Emiratos Árabes Unidos",
+   "confianza": "alta",
+   "motivo": "Portal gubernamental oficial sobre visados y trámites."
   }
  }
 }
