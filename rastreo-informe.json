@@ -51,8 +51,8 @@
   },
   {
    "id": "futurelearning",
-   "estado": "ok",
-   "vistos": 25,
+   "estado": "error",
+   "vistos": 0,
    "nuevos": 0
   },
   {
@@ -63,8 +63,8 @@
   },
   {
    "id": "frenchnormandy",
-   "estado": "ok",
-   "vistos": 6,
+   "estado": "error",
+   "vistos": 0,
    "nuevos": 0
   },
   {
@@ -105,5 +105,5 @@
   }
  ],
  "nuevos": 0,
- "yaConocidos": 123
+ "yaConocidos": 101
 }
