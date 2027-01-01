@@ -372,7 +372,7 @@ Erasmus+ 2027 (35 países en total). La web lo muestra en:
 
 El panel «Publicar en GitHub» está al principio de la vista «Nuevas entidades
 y cursos» (`#panelPublica`). Guarda un único token (`erasmus-gh-token`) y un
-único repositorio (`erasmus-gh-repo`, por defecto `forspotifylifetime-svg/forspotifylifetime-svg.github.io`).
+único repositorio (`erasmus-gh-repo`, por defecto `erasfp/erasfp.github.io`).
 Botones: **Publicar todo** (entidades, fuentes y cursos), **Publicar nuevas
 entidades**, **Publicar nuevas fuentes**, **Publicar nuevos cursos**, **Guardar
 token** y **Borrar token**. Los ids son `ghRepo`, `ghToken`, `btnPublicarTodo`,

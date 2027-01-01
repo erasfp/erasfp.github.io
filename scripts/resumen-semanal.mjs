@@ -16,7 +16,7 @@ import path from 'path';
 import { enviarCorreo } from './smtp.mjs';
 
 const RAIZ = path.resolve(process.cwd());
-const WEB = 'https://forspotifylifetime-svg.github.io/';
+const WEB = 'https://erasfp.github.io/';
 const DIAS = 7;
 
 function leerJSON(p, porDefecto) {

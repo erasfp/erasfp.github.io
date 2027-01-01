@@ -2157,8 +2157,8 @@
   // aprobados. El token y el repositorio se guardan una vez en este navegador.
   var CLAVE_GH = 'erasmus-gh-token';
   var CLAVE_REPO = 'erasmus-gh-repo';
-  var REPO_DEFECTO = 'forspotifylifetime-svg/forspotifylifetime-svg.github.io';
-  var REPOS_ANTIGUOS = ['jorgerray/Erasmus-', 'erasmus-jorge/Erasmus--', 'Erasmus-J/Erasmus-J.github.io'];
+  var REPO_DEFECTO = 'erasfp/erasfp.github.io';
+  var REPOS_ANTIGUOS = ['jorgerray/Erasmus-', 'erasmus-jorge/Erasmus--', 'Erasmus-J/Erasmus-J.github.io', 'forspotifylifetime-svg/forspotifylifetime-svg.github.io'];
   function repoMigrado(r) { return REPOS_ANTIGUOS.indexOf(r) >= 0 ? REPO_DEFECTO : r; }
 
   function ghTexto(sel) { return ($(sel) && $(sel).value || '').trim(); }

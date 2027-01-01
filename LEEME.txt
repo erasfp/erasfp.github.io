@@ -7,7 +7,7 @@ CAMBIOS DE ÚLTIMA HORA (20-12-2026 · panel único de publicación y textos)
    antiguos (entidades, fuentes, cursos) desaparecen. Un solo juego de ids:
    ghRepo, ghToken, btnPublicarTodo, btnPublicarCand, btnPublicarFc,
    btnPublicarCursos, btnGuardarToken, btnBorrarToken, publicaEstado,
-   publicaResumen. El repo por defecto pasa a forspotifylifetime-svg/forspotifylifetime-svg.github.io
+   publicaResumen. El repo por defecto pasa a erasfp/erasfp.github.io
    (y se migra solo si estaba el antiguo jorgerray/Erasmus-).
 2. La vista se llama «Nuevas entidades y cursos» (antes «Revisión y
    aprobados»); secciones: 1 Entidades candidatas, 2 Fuentes candidatas,
@@ -28,7 +28,7 @@ CAMBIOS DE ÚLTIMA HORA (20-12-2026 · panel único de publicación y textos)
    intermediarias.», «Revisar para incorporar a la web.», «Vuelos» en la
    calculadora, y los textos nuevos de entidades/fuentes candidatas.
 6. URLs: og:image y enlace del correo semanal pasan al repo nuevo
-   forspotifylifetime-svg/forspotifylifetime-svg.github.io (https://forspotifylifetime-svg.github.io/).
+   erasfp/erasfp.github.io (https://erasfp.github.io/).
 
 BUSCADOR ERASMUS+ FP · paquete completo · 16 de diciembre de 2026
 
@@ -168,7 +168,7 @@ CÓMO SE ACTUALIZA (10 minutos, una vez)
 ---------------------------------------
 1. Descomprime este ZIP. Verás index.html, assets/, scripts/, fuente/,
    .github/, assets/leaflet/..., README.md, LEEME.txt y los JSON de estado.
-2. En el repositorio forspotifylifetime-svg/forspotifylifetime-svg.github.io, rama main, sustituye TODO el
+2. En el repositorio erasfp/erasfp.github.io, rama main, sustituye TODO el
    contenido por el de este ZIP:
    - Add file -> Upload files, arrastra el CONTENIDO de la carpeta (no la
      carpeta), y haz commit.
@@ -181,7 +181,7 @@ CÓMO SE ACTUALIZA (10 minutos, una vez)
    permissions, Read and write. Guarda.
 5. Actions -> «Actualizar catálogo y enlaces» -> Run workflow.
    Deben salir en verde los pasos, incluido «Rastrear entidades candidatas».
-6. Abre https://forspotifylifetime-svg.github.io/ con Ctrl+F5.
+6. Abre https://erasfp.github.io/ con Ctrl+F5.
 
 PARA EL CORREO DE LOS LUNES
 ---------------------------
