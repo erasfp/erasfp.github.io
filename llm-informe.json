@@ -2,7 +2,7 @@
  "fecha": "2027-01-02",
  "modelo": "gemini-3.5-flash-lite",
  "revisadas": 8,
- "promovidas": 2,
+ "promovidas": 4,
  "vistas": {
   "visitedufinn.com": {
    "fecha": "2026-12-16",
@@ -849,6 +849,70 @@
    "pais": "Malta",
    "confianza": "alta",
    "motivo": "Escuela de idiomas que ofrece cursos Erasmus+ de formación para profesores."
+  },
+  "belsmalta.com": {
+   "fecha": "2027-01-02",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Malta",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación lingüística y profesional para adultos."
+  },
+  "goabroad.com": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Portal generalista de búsqueda de viajes y estancias en el extranjero."
+  },
+  "ihmalta.com": {
+   "fecha": "2027-01-02",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Malta",
+   "confianza": "alta",
+   "motivo": "Escuela de idiomas con cursos específicos de Teacher Training."
+  },
+  "esmovia.es": {
+   "fecha": "2027-01-02",
+   "util": true,
+   "tipo": "intermediaria",
+   "pais": "España",
+   "confianza": "alta",
+   "motivo": "Organiza movilidades, prácticas y cursos Erasmus+ para profesores."
+  },
+  "gva.es": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "España",
+   "confianza": "alta",
+   "motivo": "Portal institucional y educativo autonómico general."
+  },
+  "caib.es": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "España",
+   "confianza": "alta",
+   "motivo": "Portal web oficial de administración regional."
+  },
+  "weebly.com": {
+   "fecha": "2027-01-02",
+   "util": true,
+   "tipo": "instituto",
+   "pais": "España",
+   "confianza": "alta",
+   "motivo": "Instituto de FP con proyectos Erasmus+ y movilidad."
+  },
+  "atlanticlanguage.com": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Sitio web hackeado o de contenido spam y apuestas."
   }
  }
 }
