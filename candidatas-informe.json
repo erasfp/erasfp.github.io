@@ -2,7 +2,7 @@
  "fecha": "2027-01-02",
  "cursos": 36,
  "socios": 8,
- "nuevas": 0,
+ "nuevas": 1,
  "fuentes": [
   {
    "url": "https://www.twinenglishcentres.com/courses/teacher-development",
@@ -42,15 +42,15 @@
   {
    "url": "https://www.itc-international.eu/",
    "tipo": "curso",
-   "estado": "error",
-   "codigo": 0,
+   "estado": "ok",
+   "codigo": 200,
    "halladas": 0
   },
   {
    "url": "https://www.itc-international.eu/erasmusplus/ict-in-education",
    "tipo": "curso",
-   "estado": "error",
-   "codigo": 0,
+   "estado": "ok",
+   "codigo": 200,
    "halladas": 0
   },
   {
@@ -310,7 +310,7 @@
    "tipo": "socios",
    "estado": "ok",
    "codigo": 200,
-   "halladas": 0
+   "halladas": 1
   }
  ]
 }
