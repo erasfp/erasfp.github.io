@@ -58,6 +58,11 @@
    "detectados": 99,
    "añadidos": 0
   },
+  "ntredu": {
+   "nombre": "New Teaching Resources (NTR)",
+   "detectados": 1,
+   "añadidos": 0
+  },
   "ela": {
    "nombre": "ELA · Erasmus Training Courses",
    "detectados": 0,
@@ -103,19 +108,14 @@
    "detectados": 12,
    "añadidos": 0
   },
-  "fc-technology-ireland-ict-skillnet": {
-   "nombre": "Technology Ireland ICT Skillnet",
-   "detectados": 35,
-   "añadidos": 0
-  },
   "fc-training-europe": {
    "nombre": "Training Europe",
    "detectados": 112,
    "añadidos": 0
   },
-  "fc-europe-for-all": {
-   "nombre": "Europe For All",
-   "detectados": 11,
+  "fc-technology-ireland-ict-skillnet": {
+   "nombre": "Technology Ireland ICT Skillnet",
+   "detectados": 35,
    "añadidos": 0
   },
   "fc-europuente": {

@@ -2,6 +2,63 @@
  "generado": "2027-01-02",
  "candidatas": [
   {
+   "dominio": "site.com",
+   "base": "https://frenchinnormandy.my.site.com/",
+   "web": "https://frenchinnormandy.my.site.com/",
+   "nombre": "French in Normandy Booking Portal",
+   "pais": "Francia",
+   "tipo": "organizadora",
+   "api": false,
+   "eps": [],
+   "html": "https://frenchinnormandy.my.site.com/?s=",
+   "estado_http": 200,
+   "title": "French in Normandy Booking Portal",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación para profesores de francés (Teachers Training). · «French in Normandy Booking Portal»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  },
+  {
+   "dominio": "lyon-bleu.com",
+   "base": "https://lyon-bleu.com/",
+   "web": "https://lyon-bleu.com/",
+   "nombre": "Immersion Lyon Bleu International",
+   "pais": "Francia",
+   "tipo": "organizadora",
+   "api": true,
+   "eps": [
+    "posts",
+    "pages"
+   ],
+   "html": "",
+   "estado_http": 200,
+   "title": "Nos partenaires et institutions - Lyon Bleu International",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de francés para profesores y profesionales. · «Nos partenaires et institutions - Lyon Bleu International»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  },
+  {
+   "dominio": "tinker-project.eu",
+   "base": "https://tinker-project.eu/",
+   "web": "https://tinker-project.eu/",
+   "nombre": "TINKER",
+   "pais": "",
+   "tipo": "organizadora",
+   "api": true,
+   "eps": [
+    "posts",
+    "pages"
+   ],
+   "html": "",
+   "estado_http": 200,
+   "title": "TINKER training courses – TINKER",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación para educadores en informática. · «TINKER training courses – TINKER»",
+   "confianza": "alta",
+   "detectado": "2026-12-20",
+   "origen": "llm"
+  },
+  {
    "dominio": "belsmalta.com",
    "base": "https://belsmalta.com/",
    "web": "https://belsmalta.com/",

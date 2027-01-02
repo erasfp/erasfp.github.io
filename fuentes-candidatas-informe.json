@@ -4,7 +4,7 @@
  "revisadas": 40,
  "paginas": 123,
  "nuevas": 0,
- "pendientes": 0,
+ "pendientes": 3,
  "siguiente": 92,
  "detalle": [
   {
@@ -18,8 +18,9 @@
   {
    "entidad": "Leicester College",
    "url": "https://www.leicestercollege.ac.uk/",
-   "estado": "error",
-   "codigo": 0,
+   "estado": "ok",
+   "paginas": 5,
+   "sitemap": 2,
    "enlaces": 0
   },
   {
@@ -41,9 +42,8 @@
   {
    "entidad": "Middlesbrough College",
    "url": "https://www.mbro.ac.uk/",
-   "estado": "ok",
-   "paginas": 3,
-   "sitemap": 0,
+   "estado": "http",
+   "codigo": 403,
    "enlaces": 0
   },
   {
