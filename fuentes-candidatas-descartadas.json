@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "lista": [
   {
    "nombre": "Erasmus+ STTAIRS",
@@ -21,6 +21,27 @@
    "web": "https://ikastaroak.imaltuna.com/",
    "evidencia": "filtro IA (Gemini): Ofrece cursos de formación profesional presenciales. · «Ikastaroak»",
    "descartado": "2026-12-18"
+  },
+  {
+   "nombre": "French in Normandy Booking Portal",
+   "dominio": "site.com",
+   "web": "https://frenchinnormandy.my.site.com/",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación para profesores de francés (Teachers Training). · «French in Normandy Booking Portal»",
+   "descartado": "2027-01-02"
+  },
+  {
+   "nombre": "Immersion Lyon Bleu International",
+   "dominio": "lyon-bleu.com",
+   "web": "https://lyon-bleu.com/",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de francés para profesores y profesionales. · «Nos partenaires et institutions - Lyon Bleu International»",
+   "descartado": "2027-01-02"
+  },
+  {
+   "nombre": "TINKER",
+   "dominio": "tinker-project.eu",
+   "web": "https://tinker-project.eu/",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de formación para educadores en informática. · «TINKER training courses – TINKER»",
+   "descartado": "2027-01-02"
   }
  ]
 }
