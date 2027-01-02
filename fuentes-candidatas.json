@@ -491,6 +491,64 @@
    "confianza": "alta",
    "detectado": "2027-01-02",
    "origen": "llm"
+  },
+  {
+   "dominio": "belsmalta.com",
+   "base": "https://belsmalta.com/",
+   "web": "https://belsmalta.com/",
+   "nombre": "BELS",
+   "pais": "Malta",
+   "tipo": "organizadora",
+   "api": true,
+   "eps": [
+    "posts",
+    "pages"
+   ],
+   "html": "",
+   "estado_http": 200,
+   "title": "Learn English in Malta and Gozo - BELS Malta English Schools",
+   "evidencia": "filtro IA (Gemini): Ofrece cursos de idiomas y formación profesional para adultos. · «Learn English in Malta and Gozo - BELS Malta English Schools»",
+   "confianza": "media",
+   "detectado": "2027-01-02",
+   "origen": "llm"
+  },
+  {
+   "dominio": "ihmalta.com",
+   "base": "https://ihmalta.com/",
+   "web": "https://ihmalta.com/",
+   "nombre": "International House Malta",
+   "pais": "Malta",
+   "tipo": "organizadora",
+   "api": false,
+   "eps": [],
+   "html": "https://ihmalta.com/?s=",
+   "estado_http": 200,
+   "title": "Learn English in Malta | International House Malta",
+   "evidencia": "filtro IA (Gemini): Escuela de idiomas con cursos específicos de Teacher Training. · «Learn English in Malta | International House Malta»",
+   "confianza": "alta",
+   "detectado": "2027-01-02",
+   "origen": "llm"
+  },
+  {
+   "dominio": "esmovia.es",
+   "base": "https://esmovia.es/",
+   "web": "https://esmovia.es/",
+   "nombre": "Esmovia",
+   "pais": "España",
+   "tipo": "intermediaria",
+   "api": true,
+   "eps": [
+    "posts",
+    "pages",
+    "ajde_events"
+   ],
+   "html": "",
+   "estado_http": 200,
+   "title": "Home - Esmovia",
+   "evidencia": "filtro IA (Gemini): Empresa organizadora de movilidades Erasmus+ para profesores y estudiantes. · «Home - Esmovia»",
+   "confianza": "alta",
+   "detectado": "2027-01-02",
+   "origen": "llm"
   }
  ]
 }
