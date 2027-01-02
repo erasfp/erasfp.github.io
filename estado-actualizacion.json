@@ -38,8 +38,18 @@
    "detectados": 145,
    "añadidos": 0
   },
-  "etimalta": {
-   "nombre": "ETI Malta",
+  "ela": {
+   "nombre": "ELA · Erasmus Training Courses",
+   "detectados": 0,
+   "añadidos": 0
+  },
+  "itc": {
+   "nombre": "ITC International",
+   "detectados": 0,
+   "añadidos": 0
+  },
+  "learninstitute": {
+   "nombre": "LEARN Institute",
    "detectados": 0,
    "añadidos": 0
   },
