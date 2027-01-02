@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "fuentes": [
   {
    "id": "erasmuslearn",
@@ -51,8 +51,8 @@
   },
   {
    "id": "futurelearning",
-   "estado": "error",
-   "vistos": 0,
+   "estado": "ok",
+   "vistos": 25,
    "nuevos": 0
   },
   {
@@ -63,8 +63,8 @@
   },
   {
    "id": "frenchnormandy",
-   "estado": "error",
-   "vistos": 0,
+   "estado": "ok",
+   "vistos": 6,
    "nuevos": 0
   },
   {

@@ -1,8 +1,8 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "modelo": "gemini-3.5-flash-lite",
- "revisadas": 4,
- "promovidas": 1,
+ "revisadas": 8,
+ "promovidas": 2,
  "vistas": {
   "visitedufinn.com": {
    "fecha": "2026-12-16",
@@ -785,6 +785,70 @@
    "pais": "Emiratos Árabes Unidos",
    "confianza": "alta",
    "motivo": "Portal gubernamental oficial sobre visados y trámites."
+  },
+  "google.ie": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Portal generalista sin relación con Erasmus+."
+  },
+  "engageats.co.uk": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Portal de empleo y contratación del City of Glasgow College."
+  },
+  "snapchat.com": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Red social sin contenido de formación docente."
+  },
+  "libanswers.com": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "Reino Unido",
+   "confianza": "alta",
+   "motivo": "Sección de preguntas frecuentes para estudiantes del centro."
+  },
+  "zohopublic.eu": {
+   "fecha": "2027-01-02",
+   "util": true,
+   "tipo": "intermediaria",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Ofrece cursos de formación Erasmus+ y job shadowing para profesorado VET."
+  },
+  "learninglanguagesabroad.com": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "media",
+   "motivo": "Portal de cursos de idiomas generales en el extranjero sin enfoque Erasmus+."
+  },
+  "ecenglish.com": {
+   "fecha": "2027-01-02",
+   "util": false,
+   "tipo": "no",
+   "pais": "",
+   "confianza": "alta",
+   "motivo": "Escuela de inglés general para estudiantes y adultos, sin cursos específicos Erasmus+."
+  },
+  "iels.school": {
+   "fecha": "2027-01-02",
+   "util": true,
+   "tipo": "organizadora",
+   "pais": "Malta",
+   "confianza": "alta",
+   "motivo": "Escuela de idiomas que ofrece cursos Erasmus+ de formación para profesores."
   }
  }
 }
