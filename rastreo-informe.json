@@ -71,7 +71,7 @@
    "id": "atlas",
    "estado": "ok",
    "vistos": 17,
-   "nuevos": 0
+   "nuevos": 1
   },
   {
    "id": "lyonbleu",
@@ -104,6 +104,6 @@
    "nuevos": 0
   }
  ],
- "nuevos": 0,
- "yaConocidos": 126
+ "nuevos": 1,
+ "yaConocidos": 132
 }

@@ -2,8 +2,8 @@
  "cuando": "2027-01-02T18:56:32.862Z",
  "enlaces": {
   "total": 92,
-  "ok": 78,
-  "bloqueados": 13,
+  "ok": 77,
+  "bloqueados": 14,
   "rotos": 0,
   "dudosos": 1
  },
@@ -78,8 +78,8 @@
    "detectados": 75,
    "añadidos": 0
   },
-  "clic": {
-   "nombre": "CLIC International House",
+  "itc": {
+   "nombre": "ITC International",
    "detectados": 0,
    "añadidos": 0
   },
@@ -158,9 +158,9 @@
    "detectados": 36,
    "añadidos": 0
   },
-  "fc-account": {
-   "nombre": "Account",
-   "detectados": 10,
+  "fc-hesl-ireland": {
+   "nombre": "HESL Ireland",
+   "detectados": 66,
    "añadidos": 0
   }
  },

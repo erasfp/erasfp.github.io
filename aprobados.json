@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "cursos": [
   {
    "titulo": "Erasmus+ Mobility Documents & Resources",
@@ -819,6 +819,27 @@
    "organizadora": "PMS Erasmus Plus",
    "pais": "Islandia",
    "aprobado": "2026-12-17"
+  },
+  {
+   "titulo": "Split - Intensive English Language Course for Teachers and School Staff (10 days)",
+   "url": "https://erasmuscoursescroatia.com/registration/split-intensive-english-language-course-for-teachers-and-school-staff-10-days/",
+   "organizadora": "Erasmus Courses Croatia",
+   "pais": "Croacia",
+   "aprobado": "2027-01-02"
+  },
+  {
+   "titulo": "English Course in Liverpool | Atlas",
+   "url": "https://atlaslanguageschool.com/english-course-liverpool/",
+   "organizadora": "Atlas Language School",
+   "pais": "Irlanda / Malta",
+   "aprobado": "2027-01-02"
+  },
+  {
+   "titulo": "Erasmus+ Staff Mobility Courses",
+   "url": "https://proyectoiberico.pl/erasmus-staff-mobility-courses/",
+   "organizadora": "Proyecto Ibérico",
+   "pais": "Polonia",
+   "aprobado": "2027-01-02"
   }
  ]
 }
